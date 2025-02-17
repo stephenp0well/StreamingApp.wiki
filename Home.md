@@ -8,7 +8,8 @@ This project implements a **Media Streaming System** in C++ using **Object-Orien
 
 The class structure follows the UML diagram below:
 
-> *(https://github.com/user-attachments/assets/27002600-c1ea-4133-94b1-3906cd355d3b)*
+> *(https://github.com/user-attachments/assets/b5782f3d-6991-403d-834c-aa9d1501f25a)*
+
 
 ## Class Descriptions
 
@@ -63,33 +64,3 @@ The class structure follows the UML diagram below:
 - **Polymorphism**: `display()` is overridden in `Movie` and `TV_Series`.
 - **Constructors with Initializer Lists**: Used in multiple classes for efficient object creation.
 - **Data Integrity Checks**: Ensures valid input values for attributes.
-
-## Installation & Usage
-
-1. Clone the repository:
-   ```sh
-   git clone https://github.com/yourusername/yourrepo.git
-   ```
-2. Compile the project using a C++ compiler:
-   ```sh
-   g++ -o media main.cpp Media.cpp Movie.cpp TV_Series.cpp Streaming_Service.cpp -std=c++11
-   ```
-3. Run the executable:
-   ```sh
-   ./media
-   ```
-
-## Future Improvements
-
-- Add more media types (e.g., **Documentaries**).
-- Implement a database to store media records.
-- Introduce a GUI for better user interaction.
-
-## Contributors
-
-- **Your Name** - Developer
-- Feel free to contribute by submitting a **pull request**!
-
----
-
-**GitHub Repository**: [[YourRepoLink](https://github.com/yourusername/yourrepo)](https://github.com/yourusername/yourrepo)
