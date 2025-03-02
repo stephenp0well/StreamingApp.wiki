@@ -8,7 +8,7 @@ This project implements a **Media Streaming System** in C++ using **Object-Orien
 
 The class structure follows the UML diagram below:
 
-> *![UML](https://github.com/user-attachments/assets/9bb60b76-6004-46e1-a4f2-4e9e8935d982)*
+> *![UML Class Diagram](https://github.com/user-attachments/assets/acd4b7b0-2f1e-4f51-a675-03b11e49f9bb)*
 
 
 ## Class Descriptions
